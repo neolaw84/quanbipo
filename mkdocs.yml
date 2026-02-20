@@ -1,0 +1,34 @@
+site_name: quanbipo
+site_description: Quantitative Analysis, Fundamental Analysis, Technical Analysis and everything in between.
+site_author: Ed. Law
+repo_url: https://github.com/neolaw84/quanbipo
+edit_uri: edit/main/docs/
+
+theme:
+  name: readthedocs
+  highlightjs: true
+  hljs_languages:
+    - python
+    - yaml
+    - bash
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            show_root_heading: true
+            show_source: true
+
+nav:
+  - Home: index.md
+  - User Guide:
+      - Installation & Usage: user_guide.md
+  - Developer Guide:
+      - Contributing & Testing: dev_guide.md
+  - API Reference:
+      - Data Collection: reference/data.md
+      - Technical Analysis: reference/technical.md
+  - License: license.md
